@@ -1,0 +1,29 @@
+{
+  "format": "afterbell.widget/v1",
+  "id": "afterbell.volumes",
+  "name": "Volume monitor",
+  "version": "1.0.0",
+  "blocks": [
+    {
+      "type": "stats",
+      "symbol": "JUP",
+      "fields": [
+        "volume"
+      ]
+    },
+    {
+      "type": "stats",
+      "symbol": "BONK",
+      "fields": [
+        "volume"
+      ]
+    },
+    {
+      "type": "stats",
+      "symbol": "PYTH",
+      "fields": [
+        "volume"
+      ]
+    }
+  ]
+}

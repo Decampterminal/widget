@@ -1,0 +1,25 @@
+{
+  "format": "afterbell.widget/v1",
+  "id": "afterbell.journal",
+  "name": "Session checklist",
+  "version": "1.0.0",
+  "blocks": [
+    {
+      "type": "clock",
+      "zone": "UTC",
+      "label": "UTC"
+    },
+    {
+      "type": "text",
+      "text": "01   Check the time range\n02   Compare recent volume\n03   Write down what changed"
+    },
+    {
+      "type": "stats",
+      "symbol": "active",
+      "fields": [
+        "open",
+        "volume"
+      ]
+    }
+  ]
+}

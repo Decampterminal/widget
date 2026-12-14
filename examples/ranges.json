@@ -1,0 +1,35 @@
+{
+  "format": "afterbell.widget/v1",
+  "id": "afterbell.ranges",
+  "name": "Daily ranges",
+  "version": "1.0.0",
+  "blocks": [
+    {
+      "type": "stats",
+      "symbol": "JUP",
+      "fields": [
+        "open",
+        "low",
+        "high"
+      ]
+    },
+    {
+      "type": "stats",
+      "symbol": "BONK",
+      "fields": [
+        "open",
+        "low",
+        "high"
+      ]
+    },
+    {
+      "type": "stats",
+      "symbol": "PYTH",
+      "fields": [
+        "open",
+        "low",
+        "high"
+      ]
+    }
+  ]
+}

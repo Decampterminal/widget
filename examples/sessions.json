@@ -1,0 +1,22 @@
+{
+  "format": "afterbell.widget/v1",
+  "id": "afterbell.sessions",
+  "name": "Trading sessions",
+  "version": "1.0.0",
+  "blocks": [
+    {
+      "type": "quote",
+      "symbol": "active"
+    },
+    {
+      "type": "clock",
+      "zone": "Asia/Tokyo",
+      "label": "Tokyo"
+    },
+    {
+      "type": "clock",
+      "zone": "America/New_York",
+      "label": "New York"
+    }
+  ]
+}

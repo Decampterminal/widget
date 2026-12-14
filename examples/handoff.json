@@ -1,0 +1,22 @@
+{
+  "format": "afterbell.widget/v1",
+  "id": "afterbell.handoff",
+  "name": "Shift handoff",
+  "version": "1.0.0",
+  "blocks": [
+    {
+      "type": "clock",
+      "zone": "Europe/London",
+      "label": "London"
+    },
+    {
+      "type": "text",
+      "text": "Log the session high and low.\nFlag any gaps in the trade feed."
+    },
+    {
+      "type": "clock",
+      "zone": "America/Chicago",
+      "label": "Chicago"
+    }
+  ]
+}

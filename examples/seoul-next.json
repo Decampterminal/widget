@@ -1,0 +1,36 @@
+{
+  "format": "afterbell.widget/v1",
+  "id": "desk.seoul",
+  "name": "Seoul session",
+  "version": "1.0.1",
+  "blocks": [
+    {
+      "type": "quote",
+      "symbol": "active",
+      "trend": true
+    },
+    {
+      "type": "stats",
+      "symbol": "active",
+      "fields": [
+        "high",
+        "low",
+        "volume"
+      ]
+    },
+    {
+      "type": "clock",
+      "zone": "Asia/Seoul",
+      "label": "Seoul"
+    },
+    {
+      "type": "clock",
+      "zone": "America/New_York",
+      "label": "New York"
+    },
+    {
+      "type": "text",
+      "text": "Review the opening range before the next session."
+    }
+  ]
+}
