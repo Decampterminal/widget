@@ -1,6 +1,6 @@
 # widget
 
-[한국어 가이드](README.ko.md) · [Open the widget builder](https://decamp-landing.pages.dev/widget-guide.html?template=pulse#editor) · [Preview all nine templates](https://decamp-landing.pages.dev/widgets.html)
+[Open the widget builder](https://decamp-landing.pages.dev/widget-guide.html?template=pulse#editor) · [Preview all nine templates](https://decamp-landing.pages.dev/widgets.html)
 
 Build a **decamp** desktop widget with a single JSON file. Start with [Market pulse](widget.json), which follows the selected chart, or pick an example below.
 
