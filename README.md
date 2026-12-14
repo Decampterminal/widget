@@ -1,10 +1,23 @@
-# widget
+<p align="center">
+  <a href="https://decamp-landing.pages.dev/">
+    <img src=".github/assets/decamp-hero.png" width="100%" alt="decamp — a candlestick chart reflected in a polished steel visor">
+  </a>
+</p>
 
-[Open the widget builder](https://decamp-landing.pages.dev/widget-guide.html?template=pulse#editor) · [Preview all nine templates](https://decamp-landing.pages.dev/widgets.html)
+<h1 align="center">Widget starter kit</h1>
 
-Build a **decamp** desktop widget with a single JSON file. Start with [Market pulse](widget.json), which follows the selected chart, or pick an example below.
+<p align="center">Create a decamp widget in one JSON file. Combine quotes, market stats, clocks and notes in the visual editor.</p>
 
-## Try it in decamp
+<p align="center">
+  <a href="https://decamp-landing.pages.dev/widget-guide.html?template=pulse#editor"><strong>Open the builder</strong></a> &nbsp;·&nbsp;
+  <a href="https://decamp-landing.pages.dev/widgets.html">Preview all nine templates</a> &nbsp;·&nbsp;
+  <a href="widget.schema.json">JSON schema</a> &nbsp;·&nbsp;
+  <a href="https://decamp-landing.pages.dev/download.html">Download decamp</a>
+</p>
+
+## Try Market pulse
+
+[Market pulse](widget.json) follows the selected chart. Switch markets or time ranges to see the price, high, low and volume update.
 
 1. Open **Markets → Widgets**. If you already have a widget, select **+**.
 2. Paste the following into **GitHub link or widget JSON**.
@@ -19,17 +32,17 @@ The short link loads [widget.json](widget.json) from the default branch. For ano
 
 ## Pick a template
 
-| Template | What it shows |
-| --- | --- |
-| [Market pulse](widget.json) | The active price, trend, high, low and volume |
-| [Watchlist](examples/watchlist.json) | Separate quotes for JUP, BONK and PYTH |
-| [World clock](examples/clocks.json) | Seoul, London and New York time |
-| [Daily ranges](examples/ranges.json) | Open, low and high for three markets |
-| [Trading sessions](examples/sessions.json) | The active price with Tokyo and New York clocks |
-| [Session checklist](examples/journal.json) | A UTC clock, notes and market stats |
-| [Seoul session](examples/seoul.json) | A quote, stats, a Seoul clock and a note |
-| [Volume monitor](examples/volumes.json) | Volume for three markets |
-| [Shift handoff](examples/handoff.json) | A note between London and Chicago clocks |
+| Template | What it shows | Builder |
+| --- | --- | --- |
+| [Market pulse](widget.json) | The active price, trend, high, low and volume | [Edit](https://decamp-landing.pages.dev/widget-guide.html?template=pulse#editor) |
+| [Watchlist](examples/watchlist.json) | Separate quotes for JUP, BONK and PYTH | [Edit](https://decamp-landing.pages.dev/widget-guide.html?template=watchlist#editor) |
+| [World clock](examples/clocks.json) | Seoul, London and New York time | [Edit](https://decamp-landing.pages.dev/widget-guide.html?template=clocks#editor) |
+| [Daily ranges](examples/ranges.json) | Open, low and high for three markets | [Edit](https://decamp-landing.pages.dev/widget-guide.html?template=ranges#editor) |
+| [Trading sessions](examples/sessions.json) | The active price with Tokyo and New York clocks | [Edit](https://decamp-landing.pages.dev/widget-guide.html?template=sessions#editor) |
+| [Session checklist](examples/journal.json) | A UTC clock, notes and market stats | [Edit](https://decamp-landing.pages.dev/widget-guide.html?template=journal#editor) |
+| [Seoul session](examples/seoul.json) | A quote, stats, a Seoul clock and a note | [Edit](https://decamp-landing.pages.dev/widget-guide.html?template=seoul#editor) |
+| [Volume monitor](examples/volumes.json) | Volume for three markets | [Edit](https://decamp-landing.pages.dev/widget-guide.html?template=volumes#editor) |
+| [Shift handoff](examples/handoff.json) | A note between London and Chicago clocks | [Edit](https://decamp-landing.pages.dev/widget-guide.html?template=handoff#editor) |
 
 ## Make your own
 
