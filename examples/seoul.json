@@ -1,8 +1,8 @@
 {
   "format": "afterbell.widget/v1",
   "id": "desk.seoul",
-  "name": "Seoul session",
-  "version": "1.0.0",
+  "name": "Market overview",
+  "version": "1.1.0",
   "blocks": [
     {
       "type": "quote",
@@ -20,8 +20,8 @@
     },
     {
       "type": "clock",
-      "zone": "Asia/Seoul",
-      "label": "Seoul"
+      "zone": "UTC",
+      "label": "UTC"
     },
     {
       "type": "text",

@@ -28,7 +28,7 @@
 
 3. Select **Preview**, review the card, then select **Add widget**.
 
-The short link loads [widget.json](widget.json) from the default branch. For another example, paste the URL of its JSON file, such as [the Seoul session](https://github.com/Decampterminal/widget/blob/main/examples/seoul.json). For a file on your computer, select **Open file**.
+The short link loads [widget.json](widget.json) from the default branch. For another example, paste the URL of its JSON file, such as [Market overview](https://github.com/Decampterminal/widget/blob/main/examples/seoul.json). For a file on your computer, select **Open file**.
 
 ## Pick a template
 
@@ -40,7 +40,7 @@ The short link loads [widget.json](widget.json) from the default branch. For ano
 | [Daily ranges](examples/ranges.json) | Open, low and high for three markets | [Edit](https://decamp-landing.pages.dev/widget-guide.html?template=ranges#editor) |
 | [Trading sessions](examples/sessions.json) | The active price with Tokyo and New York clocks | [Edit](https://decamp-landing.pages.dev/widget-guide.html?template=sessions#editor) |
 | [Session checklist](examples/journal.json) | A UTC clock, notes and market stats | [Edit](https://decamp-landing.pages.dev/widget-guide.html?template=journal#editor) |
-| [Seoul session](examples/seoul.json) | A quote, stats, a Seoul clock and a note | [Edit](https://decamp-landing.pages.dev/widget-guide.html?template=seoul#editor) |
+| [Market overview](examples/seoul.json) | A quote, stats, a UTC clock and a note | [Edit](https://decamp-landing.pages.dev/widget-guide.html?template=seoul#editor) |
 | [Volume monitor](examples/volumes.json) | Volume for three markets | [Edit](https://decamp-landing.pages.dev/widget-guide.html?template=volumes#editor) |
 | [Shift handoff](examples/handoff.json) | A note between London and Chicago clocks | [Edit](https://decamp-landing.pages.dev/widget-guide.html?template=handoff#editor) |
 
@@ -83,7 +83,7 @@ node check-widget.mjs widget.json
 node check-widget.mjs examples/seoul-next.json examples/seoul.json
 ```
 
-The first command checks the starter. The second compares a proposed update with its previous version. In [Seoul session 1.0.1](examples/seoul-next.json), a New York clock joins the Seoul clock. The validator checks that the ID stays the same and the version increases. An invalid file or update exits with code 1.
+The first command checks the starter. The second compares a proposed update with its previous version. In [Market overview 1.1.1](examples/seoul-next.json), a New York clock joins the UTC clock. The validator checks that the ID stays the same and the version increases. An invalid file or update exits with code 1.
 
 ## Publish and update
 
